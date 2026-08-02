@@ -47,7 +47,7 @@ namespace AdaskoTheBeAsT.FluentValidation.SimpleInjector.Test
             var context = new ValidationContext<Person?>(instanceToValidate: null);
 
             // Act
-            var result = await _sut.ValidateAsync(context);
+            var result = await _sut.ValidateAsync(context, TestContext.Current.CancellationToken);
 
             // Assert
             result.IsValid.Should().BeTrue();
@@ -60,7 +60,7 @@ namespace AdaskoTheBeAsT.FluentValidation.SimpleInjector.Test
             var context = new ValidationContext<Person?>(new Person());
 
             // Act
-            var result = await _sut.ValidateAsync(context);
+            var result = await _sut.ValidateAsync(context, TestContext.Current.CancellationToken);
 
             // Assert
             result.IsValid.Should().BeTrue();
