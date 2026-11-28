@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFrameworks>net10.0;net9.0;net8.0</TargetFrameworks>
+    <TargetFrameworks>net11.0;net10.0</TargetFrameworks>
     <ProjectGuid>E2EE84CB-4AAA-424C-A8FB-B5904D45AC06</ProjectGuid>
   </PropertyGroup>
 
@@ -21,7 +21,7 @@
     <Copyright>Adam "AdaskoTheBeAsT" Pluciński</Copyright>
     <PackageTags>FluentValidation;SimpleInjector</PackageTags>
     <PackageReleaseNotes>
-      - update FluentValidation 12.1.1
+      - update FluentValidation 12.2.0
       - update SimpleInjector 5.6.0
     </PackageReleaseNotes>
     <PackageReadmeFile>README.md</PackageReadmeFile>
@@ -33,7 +33,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="FluentValidation" Version="[12.1.1,13.0.0)" />
+    <PackageReference Include="FluentValidation" Version="[12.2.0,13.0.0)" />
     <PackageReference Include="SimpleInjector" Version="[5.6.0,6.0.0)" />
   </ItemGroup>
 
