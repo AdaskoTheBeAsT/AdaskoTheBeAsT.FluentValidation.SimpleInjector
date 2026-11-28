@@ -6,7 +6,6 @@
     <File Path=".editorconfig" />
     <File Path=".gitignore" />
     <File Path=".runsettings" />
-    <File Path="AdaskoTheBeAsT.FluentValidation.SimpleInjector.sln.DotSettings" />
     <File Path="AdaskoTheBeAsT.ruleset" />
     <File Path="coverage.settings.xml" />
     <File Path="DeterministicBuild.targets" />
